@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-bot/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-bot/releases/download/v0.2.0-alpha.12/plugin-bot.zip",
-  "sha256": "c3d50623b44c76b2714f55e30eb87af5491c4e2605719fffbf5da31cb27635b0"
+  "sha256": "853b67229ef9e19fbaf64e6856137f01dda21a6fca2073d10dc5367e88aae902"
 }
