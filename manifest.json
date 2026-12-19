@@ -1,13 +1,13 @@
 {
   "key": "bot",
   "name": "Bot",
-  "version": "0.2.0-alpha.11",
+  "version": "0.2.0-alpha.12",
   "description": "Chat bot with commands, timers, and moderation.",
   "icon": "at-icons:bot",
   "entry": "dist/index.js",
   "dependencies": [],
   "cuesparkVersion": ">=0.1.0",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-bot/main/manifest.json",
-  "downloadUrl": "https://github.com/cuespark/plugin-bot/releases/download/v0.2.0-alpha.11/plugin-bot.zip",
-  "sha256": "238f1b72888bb8c72e47f4f418a8226f6bcdacf4a8ec1b0e569b6480561c8c30"
+  "downloadUrl": "https://github.com/cuespark/plugin-bot/releases/download/v0.2.0-alpha.12/plugin-bot.zip",
+  "sha256": "0ada90e415804ced5535feaa4cb1cf356e49e21105c8f052412f6d492690e269"
 }
